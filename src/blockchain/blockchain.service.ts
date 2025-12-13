@@ -4,7 +4,8 @@ import { firstValueFrom } from 'rxjs';
 import { Blockchain } from './models/blockchain.entity';
 import { Block } from './models/block.entity';
 import { Transaction } from './models/transaction.entity';
-import { CreateTransactionDto, AddNodesDto } from './dto/blockchain.dto';
+import { AddNodesDto } from './dto/node.dto';
+import { CreateTransactionDto } from './dto/transaction.dto';
 
 @Injectable()
 export class BlockchainService {

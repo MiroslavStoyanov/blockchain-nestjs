@@ -1,13 +1,5 @@
-import {
-  IsString,
-  IsNumber,
-  IsNotEmpty,
-  IsPositive,
-  IsArray,
-  ArrayMinSize,
-  IsUrl,
-} from 'class-validator';
 import { ApiProperty } from '@nestjs/swagger';
+import { IsNotEmpty, IsNumber, IsPositive, IsString } from 'class-validator';
 
 export class CreateTransactionDto {
   @ApiProperty({
@@ -33,16 +25,4 @@ export class CreateTransactionDto {
   @IsNumber()
   @IsPositive()
   amount: number;
-}
-
-export class AddNodesDto {
-  @ApiProperty({
-    description: 'Array of node URLs to add to the network',
-    example: ['http://127.0.0.1:3001', 'http://127.0.0.1:3002'],
-    type: [String],
-  })
-  @IsArray()
-  @ArrayMinSize(1)
-  @IsUrl({}, { each: true })
-  nodes: string[];
 }

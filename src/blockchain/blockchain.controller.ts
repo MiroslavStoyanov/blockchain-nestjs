@@ -1,7 +1,8 @@
 import { Controller, Get, Post, Body, HttpCode, HttpStatus } from '@nestjs/common';
 import { ApiTags, ApiOperation, ApiResponse } from '@nestjs/swagger';
 import { BlockchainService } from './blockchain.service';
-import { CreateTransactionDto, AddNodesDto } from './dto/blockchain.dto';
+import { AddNodesDto } from './dto/node.dto';
+import { CreateTransactionDto } from './dto/transaction.dto';
 
 @ApiTags('blockchain')
 @Controller('chain')

@@ -5,6 +5,7 @@ import { BlockchainService } from './blockchain.service';
 
 describe('BlockchainController', () => {
   let controller: BlockchainController;
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   let service: BlockchainService;
 
   beforeEach(async () => {
