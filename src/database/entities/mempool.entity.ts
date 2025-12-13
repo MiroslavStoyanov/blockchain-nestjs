@@ -1,8 +1,6 @@
 import { Entity, Column, PrimaryGeneratedColumn, CreateDateColumn, Index } from 'typeorm';
 
 @Entity('mempool')
-@Index(['feePerByte'])
-@Index(['priority'])
 export class MempoolEntity {
   @PrimaryGeneratedColumn('uuid')
   id: string;
