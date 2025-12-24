@@ -33,10 +33,10 @@ export class AddressEntity {
   balance: number;
 
   @Column({ type: 'bigint', default: 0 })
-  totalReceived: number;
+  totalReceived: bigint;
 
   @Column({ type: 'bigint', default: 0 })
-  totalSent: number;
+  totalSent: bigint;
 
   @Column({ type: 'int', default: 0 })
   transactionCount: number;

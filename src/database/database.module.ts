@@ -12,6 +12,7 @@ import {
   MempoolEntity,
   OrphanBlockEntity,
 } from './entities';
+import { RepositoriesModule } from './repositories/repositories.module';
 
 @Module({
   imports: [
@@ -30,7 +31,8 @@ import {
       MempoolEntity,
       OrphanBlockEntity,
     ]),
+    RepositoriesModule,
   ],
-  exports: [TypeOrmModule],
+  exports: [TypeOrmModule, RepositoriesModule],
 })
 export class DatabaseModule {}
